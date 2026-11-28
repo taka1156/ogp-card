@@ -19,14 +19,16 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
+# Node 25+ には corepack が同梱されないため pnpm を直接インストールする
+# (以降のバージョンは package.json の packageManager に合わせて pnpm が自動で切り替える)
+RUN npm install -g pnpm@12.23.0
+
 RUN sed -i -e 's/# ja_JP.UTF-8 UTF-8/ja_JP.UTF-8 UTF-8/' /etc/locale.gen && \
     locale-gen ja_JP.UTF-8
 
 ENV LANG=ja_JP.UTF-8 \
     LANGUAGE=ja_JP:ja \
     LC_ALL=ja_JP.UTF-8
-
-RUN corepack enable && corepack prepare pnpm@9.15.4 --activate
 
 RUN git lfs install
 
