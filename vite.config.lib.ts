@@ -1,11 +1,12 @@
 import minifyHTML from "@lit-labs/rollup-plugin-minify-html-literals";
-import { transform } from "esbuild";
 import { defineConfig } from "vite";
 
 export default defineConfig({
 	root: ".",
+	// The output lives inside public/, so don't copy public/ into it.
+	publicDir: false,
 	build: {
-		outDir: "./assets/lib",
+		outDir: "./public/lib",
 		emptyOutDir: true,
 		minify: true,
 		cssCodeSplit: false,
@@ -15,23 +16,13 @@ export default defineConfig({
 			fileName: (format) => `ogp-card.${format}.js`,
 			formats: ["es", "umd"],
 		},
-	},
-	plugins: [
-		minifyHTML(),
-		{
-			name: "minify-whitespace-only",
-			enforce: "post",
-			async generateBundle(_, bundle) {
-				for (const chunk of Object.values(bundle)) {
-					if (chunk.type === "chunk") {
-						const result = await transform(chunk.code, {
-							minifyWhitespace: true,
-							loader: "js",
-						});
-						chunk.code = result.code;
-					}
-				}
+		rolldownOptions: {
+			output: {
+				// Vite disables whitespace removal (codegen: false) for ES lib builds by default.
+				// Re-enable it so the ES output is fully minified like the UMD output.
+				minify: { compress: true, mangle: true, codegen: { removeWhitespace: true } },
 			},
 		},
-	],
+	},
+	plugins: [minifyHTML()],
 });

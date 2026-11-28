@@ -21,11 +21,13 @@
     "include": [
         "vite-env.d.ts",
         "src",
+        "vite.config.ts",
         "vite.config.lib.ts",
     ],
     "exclude": [
         "node_modules",
-        "**/assets/**"
+        "dist",
+        "public/lib"
     ],
     "typeRoots": [
         "./node_modules/@types",
