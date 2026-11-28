@@ -4,7 +4,7 @@
   "service": "app",
   "workspaceFolder": "/workspace",
   "dockerComposeFile": "docker-compose.yml",
-  "postCreateCommand": "pnpm install",
+  "postCreateCommand": "pnpm install && pnpm husky",
   "features": {
     "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
