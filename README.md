@@ -8,8 +8,8 @@ Worker の API と、Lit ベースの Web Component を組み合わせて構成�
 - バックエンド: Cloudflare Workers + Hono
 - API: OGP 取得用の `/api/ogp`
 - コンポーネント: `ogp-card` Web Component
-- アセット配信: Wrangler の static assets を利用
-- ビルド: Vite でライブラリを生成
+- アセット配信: Workers の static assets を利用
+- ビルド: Vite（Rolldown）でライブラリと Worker を生成（`@cloudflare/vite-plugin`）
 
 ## 必要環境
 
@@ -28,24 +28,31 @@ pnpm install
 ## 開発コマンド
 
 ```bash
-pnpm build
+pnpm build:lib
 ```
 
 `vite.config.lib.ts` を使って、`src/components/OGPCard/index.ts` からライブラリをビルドします。
-生成物は `assets/lib/` 配下に出力されます。
+生成物は `public/lib/` 配下に出力されます。
+
+```bash
+pnpm build
+```
+
+`pnpm build:lib` の後、`vite.config.ts`（`@cloudflare/vite-plugin`）で Worker と静的アセットを `dist/` にビルドします。
 
 ```bash
 pnpm dev
 ```
 
-`wrangler dev` で Worker を起動します。
+`pnpm build:lib` でライブラリをビルドした後、`vite dev` で Worker を起動します（workerd 上で実行）。
 `localhost:3000` でサンプルページにアクセスできます。
 
 ```bash
-pnpm start
+pnpm deploy
 ```
 
-`pnpm build && pnpm dev` をまとめて実行します。
+`pnpm build` の後、`wrangler deploy` でデプロイします。
+`wrangler deploy` 単体ではビルドされないため、デプロイにはこちらを使用してください。
 
 ## API
 
@@ -78,7 +85,7 @@ pnpm start
 
 ```text
 .
-├── assets/
+├── public/
 │   └── lib/
 │       ├── ogp-card.es.js
 │       └── ogp-card.umd.js
@@ -98,6 +105,7 @@ pnpm start
 ├── biome.json
 ├── package.json
 ├── tsconfig.json
+├── vite.config.ts
 ├── vite.config.lib.ts
 ├── wrangler.jsonc
 ├── README.md
@@ -107,8 +115,8 @@ pnpm start
 
 ## アセット配信について
 
-`src/components/OGPCard/index.ts` をライブラリ化して、`vite build` で `assets/lib/` に出力します。
-その後、Wrangler の asset 配信で `/assets/lib/ogp-card.es.js` を公開します。
+`src/components/OGPCard/index.ts` をライブラリ化して、`public/lib/` に出力します。
+Vite が `public/` を静的アセットとして扱うため、`/lib/ogp-card.es.js` で公開されます。
 
 この構成により、Worker 本体は API 処理に集中し、静的 JavaScript は軽量に配信できます。
 
