@@ -3,8 +3,10 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
 	root: ".",
+	// The output lives inside public/, so don't copy public/ into it.
+	publicDir: false,
 	build: {
-		outDir: "./assets/lib",
+		outDir: "./public/lib",
 		emptyOutDir: true,
 		minify: true,
 		cssCodeSplit: false,

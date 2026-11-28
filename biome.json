@@ -5,6 +5,7 @@
 		"includes": [
 			"src/**/*.ts",
 			"src/**/*.tsx",
+			"vite.config.ts",
 			"vite.config.lib.ts",
 			"wrangler.jsonc",
 			"package.json"

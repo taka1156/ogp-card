@@ -8,11 +8,7 @@
     "compatibility_flags": [
         "nodejs_compat"
     ],
-    "build": {
-        "command": "pnpm build"
-    },
     "assets": {
-        "directory": "./assets",
         "binding": "ASSETS",
         "run_worker_first": true
     },
@@ -32,9 +28,5 @@
     },
     "cache": {
         "enabled": true
-    },
-    "dev": {
-        "port": 3000,
-        "ip": "0.0.0.0"
     }
 }
