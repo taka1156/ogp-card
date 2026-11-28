@@ -3,11 +3,13 @@
     "name": "ogp-card",
     "main": "src/backend/index.ts",
     "compatibility_date": "2026-09-04",
+    "workers_dev": false,
+    "preview_urls": true,
     "compatibility_flags": [
         "nodejs_compat"
     ],
     "build": {
-        "command": "yarn build",
+        "command": "pnpm build"
     },
     "assets": {
         "directory": "./assets",

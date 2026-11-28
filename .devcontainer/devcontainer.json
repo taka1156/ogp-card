@@ -1,10 +1,14 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/vscode/main/extensions/configuration-editing/schemas/devContainer.vscode.schema.json",
-  "name": "webspaces-ogp",
+  "name": "ogp-card",
   "service": "app",
   "workspaceFolder": "/workspace",
   "dockerComposeFile": "docker-compose.yml",
-  "postCreateCommand": "yarn install",
+  "postCreateCommand": "pnpm install",
+  "features": {
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "customizations": {
     "vscode": {
       "settings": {
@@ -15,8 +19,9 @@
       "extensions": [
         "MS-CEINTL.vscode-language-pack-ja",
         "streetsidesoftware.code-spell-checker",
-        "usernamehw.errorlens",
-        "biomejs.biome"
+        "biomejs.biome",
+        "anthropic.claude-code",
+        "usernamehw.errorlens"
       ]
     }
   }
