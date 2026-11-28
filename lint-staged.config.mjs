@@ -5,5 +5,5 @@
  * @type {import('lint-staged').Configuration}
  */
 export default {
-  'src/**/*.{ts,tsx}': ['eslint --fix', 'prettier --write']
+  'src/**/*.{ts,tsx}': ['biome check --write --no-errors-on-unmatched']
 };
