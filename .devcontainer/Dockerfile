@@ -26,8 +26,6 @@ ENV LANG=ja_JP.UTF-8 \
     LANGUAGE=ja_JP:ja \
     LC_ALL=ja_JP.UTF-8
 
-RUN corepack enable && corepack prepare pnpm@9.15.4 --activate
-
 RUN git lfs install
 
 RUN ln -sf /usr/share/zoneinfo/Asia/Tokyo /etc/localtime \
