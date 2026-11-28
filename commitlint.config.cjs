@@ -1,6 +1,5 @@
 module.exports = {
   extends: ['@commitlint/config-conventional'],
-  parserPreset: 'conventional-changelog-conventionalcommits',
   rules: {
     'scope-empty': [2, 'always'],
     'subject-empty': [0, 'always'],
