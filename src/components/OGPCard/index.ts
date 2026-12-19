@@ -39,6 +39,7 @@ export class OgpCard extends LitElement {
 			font-family:
 				-apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN",
 				"Hiragino Sans", Meiryo, sans-serif;
+			width: 100%;
 			max-width: 480px;
 		}
 
@@ -50,7 +51,8 @@ export class OgpCard extends LitElement {
 			border: 1px solid var(--ogp-border);
 			border-radius: 10px;
 			overflow: hidden;
-			width: 400px;
+			box-sizing: border-box;
+			width: 100%;
 			background: var(--ogp-bg);
 			transition: border-color 0.15s ease;
 		}
