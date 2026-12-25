@@ -197,7 +197,7 @@ importers:
         version: 2.6.11
       '@cloudflare/vite-plugin':
         specifier: ^1.70.2
-        version: 1.72.2(@types/node@26.6.11)(vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(workerd@1.20261210.1)(wrangler@4.174.0(@types/node@26.6.11))
+        version: 1.72.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(workerd@1.20261210.1)(wrangler@4.174.0(@types/node@26.6.12))
       '@cloudflare/workers-types':
         specifier: ^5.20260905.1
         version: 5.20261214.1
@@ -212,10 +212,10 @@ importers:
         version: 0.2.0(rollup@4.68.9)
       '@types/node':
         specifier: ^26.4.1
-        version: 26.6.11
+        version: 26.6.12
       commitizen:
         specifier: ^6.0.0
-        version: 6.1.0(@types/node@26.6.11)
+        version: 6.1.0(@types/node@26.6.12)
       conventional-changelog-conventionalcommits:
         specifier: ^10.4.1
         version: 10.4.1
@@ -236,13 +236,13 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.2.2
-        version: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
       vite-plugin-dts:
         specifier: ^5.0.0
-        version: 5.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+        version: 5.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       wrangler:
         specifier: ^4.169.0
-        version: 4.174.0(@types/node@26.6.11)
+        version: 4.174.0(@types/node@26.6.12)
 
 packages:
 
@@ -1165,8 +1165,8 @@ packages:
   '@types/node@18.19.130':
     resolution: {integrity: sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
@@ -2693,13 +2693,13 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261210.1
 
-  '@cloudflare/vite-plugin@1.72.2(@types/node@26.6.11)(vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(workerd@1.20261210.1)(wrangler@4.174.0(@types/node@26.6.11))':
+  '@cloudflare/vite-plugin@1.72.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(workerd@1.20261210.1)(wrangler@4.174.0(@types/node@26.6.12))':
     dependencies:
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261210.1)
-      miniflare: 5.20261201.0-beta(@types/node@26.6.11)
+      miniflare: 5.20261201.0-beta(@types/node@26.6.12)
       unenv: 2.0.0-rc.24
-      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
-      wrangler: 4.174.0(@types/node@26.6.11)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+      wrangler: 4.174.0(@types/node@26.6.12)
       ws: 8.23.1
     transitivePeerDependencies:
       - '@types/node'
@@ -3063,12 +3063,12 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@inquirer/external-editor@1.0.3(@types/node@26.6.11)':
+  '@inquirer/external-editor@1.0.3(@types/node@26.6.12)':
     dependencies:
       chardet: 2.2.0
       iconv-lite: 0.7.3
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -3280,14 +3280,14 @@ snapshots:
 
   '@types/node-fetch@2.6.13':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       form-data: 4.0.6
 
   '@types/node@18.19.130':
     dependencies:
       undici-types: 5.26.5
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -3295,7 +3295,7 @@ snapshots:
 
   '@types/ws@8.5.10':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -3591,13 +3591,13 @@ snapshots:
 
   commander@2.20.3: {}
 
-  commitizen@6.1.0(@types/node@26.6.11):
+  commitizen@6.1.0(@types/node@26.6.12):
     dependencies:
       '@commitizen/config': 1.0.1
       cachedir: 2.4.0
       dedent: 1.7.2
       detect-indent: 7.0.2
-      inquirer: 8.2.7(@types/node@26.6.11)
+      inquirer: 8.2.7(@types/node@26.6.12)
       minimist: 1.2.8
     transitivePeerDependencies:
       - '@types/node'
@@ -3968,9 +3968,9 @@ snapshots:
       strip-ansi: 5.2.0
       through: 2.3.8
 
-  inquirer@8.2.7(@types/node@26.6.11):
+  inquirer@8.2.7(@types/node@26.6.12):
     dependencies:
-      '@inquirer/external-editor': 1.0.3(@types/node@26.6.11)
+      '@inquirer/external-editor': 1.0.3(@types/node@26.6.12)
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       cli-cursor: 3.1.0
@@ -4124,10 +4124,10 @@ snapshots:
 
   mimic-fn@2.1.0: {}
 
-  miniflare@5.20261201.0-beta(@types/node@26.6.11):
+  miniflare@5.20261201.0-beta(@types/node@26.6.12):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
-      sharp: 0.35.5(@types/node@26.6.11)
+      sharp: 0.35.5(@types/node@26.6.12)
       undici: 7.30.2
       workerd: 1.20261201.1
       ws: 8.23.1
@@ -4137,12 +4137,12 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  miniflare@5.20261210.0(@types/node@26.6.11):
+  miniflare@5.20261210.0(@types/node@26.6.12):
     dependencies:
       '@cloudflare/workers-types': 5.20261210.1
       '@cspotcode/source-map-support': 0.8.1
       '@types/ws': 8.5.10
-      sharp: 0.35.5(@types/node@26.6.11)
+      sharp: 0.35.5(@types/node@26.6.12)
       undici: 8.13.1
       workerd: 1.20261210.1
       ws: 8.23.1
@@ -4403,7 +4403,7 @@ snapshots:
       tslib: 2.9.1
       upper-case-first: 2.0.2
 
-  sharp@0.35.5(@types/node@26.6.11):
+  sharp@0.35.5(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -4434,7 +4434,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   signal-exit@3.0.7: {}
 
@@ -4580,7 +4580,7 @@ snapshots:
     dependencies:
       pathe: 2.0.3
 
-  unplugin-dts@1.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)):
+  unplugin-dts@1.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)):
     dependencies:
       '@rollup/pluginutils': 5.5.1(rollup@4.68.9)
       '@volar/typescript': 2.4.31(typescript@7.0.2)
@@ -4596,7 +4596,7 @@ snapshots:
       esbuild: 0.28.2
       rolldown: 1.5.1
       rollup: 4.68.9
-      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -4623,12 +4623,12 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite-plugin-dts@5.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)):
+  vite-plugin-dts@5.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)):
     dependencies:
-      unplugin-dts: 1.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+      unplugin-dts: 1.1.2(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.68.9)(supports-color@10.2.2)(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
     optionalDependencies:
       rollup: 4.68.9
-      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@rspack/core'
       - '@vue/language-core'
@@ -4638,7 +4638,7 @@ snapshots:
       - typescript
       - webpack
 
-  vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1):
+  vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4646,7 +4646,7 @@ snapshots:
       rolldown: 1.5.1
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       esbuild: 0.28.2
       fsevents: 2.3.3
       jiti: 2.7.0
@@ -4706,7 +4706,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261210.1
       '@cloudflare/workerd-windows-64': 1.20261210.1
 
-  wrangler@4.174.0(@types/node@26.6.11):
+  wrangler@4.174.0(@types/node@26.6.12):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261210.1)
@@ -4717,7 +4717,7 @@ snapshots:
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261210.0(@types/node@26.6.11)
+      miniflare: 5.20261210.0(@types/node@26.6.12)
       path-to-regexp: 6.3.0
       undici: 8.13.1
       unenv: 2.0.0-rc.24
