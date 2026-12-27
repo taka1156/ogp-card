@@ -1,6 +1,10 @@
-# Webspaces OGP
+# OGP-Card
 
-Webspaces OGP は、URL から OGP/Twitter Card 情報を取得して表示するサンプルアプリです。
+> [!NOTE]
+> 以下に統合しました
+> https://github.com/taka1156/mono-kit
+
+OGP-Card は、URL から OGP/Twitter Card 情報を取得して表示するサンプルアプリです。
 Worker の API と、Lit ベースの Web Component を組み合わせて構成されています。
 
 ## 概要
